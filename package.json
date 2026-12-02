@@ -9,13 +9,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "vite": "latest",
-    "typescript": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "lucide-react": "latest",
-    "motion": "latest"
+    "lucide-react": "latest"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "typescript": "latest"
+  }
 }
